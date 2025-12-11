@@ -18,9 +18,6 @@ This project detects surface defects such as scratches, dents and surface damage
 - Classifies severity (OK / NG)
 - Saves final result image
 
-## 🖼 Example Output
-(Upload your output images here)
-
 ## 📌 Real Industrial Use-Cases
 - Metal surface QC  
 - Mobile frame inspection  
